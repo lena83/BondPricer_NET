@@ -1,0 +1,6 @@
+@BondPricer_HostAddress = http://localhost:5072
+
+GET {{BondPricer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BondPricer", "BondPricer.csproj", "{D6813B98-8EBF-40D0-B6CF-4DE6DA0E0D12}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BondsData", "..\BondsData\BondsData.csproj", "{D503BBC5-7E43-44C2-BE1A-B63B950181D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6813B98-8EBF-40D0-B6CF-4DE6DA0E0D12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6813B98-8EBF-40D0-B6CF-4DE6DA0E0D12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6813B98-8EBF-40D0-B6CF-4DE6DA0E0D12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6813B98-8EBF-40D0-B6CF-4DE6DA0E0D12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D503BBC5-7E43-44C2-BE1A-B63B950181D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D503BBC5-7E43-44C2-BE1A-B63B950181D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D503BBC5-7E43-44C2-BE1A-B63B950181D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D503BBC5-7E43-44C2-BE1A-B63B950181D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4EE926E1-A8C9-4FE1-A616-B3E0FDFDCC5B}
+	EndGlobalSection
+EndGlobal
