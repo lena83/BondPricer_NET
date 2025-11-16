@@ -1,3 +1,5 @@
+using BondsData;
+
 namespace BondPricer
 {
     public class Program
@@ -7,6 +9,12 @@ namespace BondPricer
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
+            builder.Services.AddSingleton<IBondLoader>(sp =>
+            {
+                var filePath = "bonds.csv";
+                return new CsvBondLoader(filePath);
+            });
+            builder.Services.AddSingleton<IBondsDataService, BondsDataService>();
 
             builder.Services.AddControllers();
 
@@ -17,7 +25,7 @@ namespace BondPricer
             app.UseHttpsRedirection();
 
             app.UseAuthorization();
-
+            app.UseSwagger();
 
             app.MapControllers();
 
