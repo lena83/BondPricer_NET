@@ -27,6 +27,10 @@ namespace BondPricer
 
             var bond = bonds.FirstOrDefault(b => b.Isin == isin);
 
+            if (bond == null)
+            {
+                return null;
+            }
             Bp bp = new Bp(bond, settlementDate);
             var dirty = bp.DirtyPrice();
             var accrued = bp.AccruedInterest();
