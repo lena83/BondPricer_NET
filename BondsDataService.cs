@@ -27,8 +27,6 @@ namespace BondPricer
 
             var bond = bonds.FirstOrDefault(b => b.Isin == isin);
 
-            BondsScheduler scheduler = new BondsScheduler(bond);
-            var paymentSchedule = scheduler.BuildSchedule(); // or injected schedule service
             Bp bp = new Bp(bond, settlementDate);
             var dirty = bp.DirtyPrice();
             var accrued = bp.AccruedInterest();

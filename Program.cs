@@ -17,6 +17,8 @@ namespace BondPricer
             builder.Services.AddSingleton<IBondsDataService, BondsDataService>();
 
             builder.Services.AddControllers();
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
 
             var app = builder.Build();
 
@@ -26,6 +28,7 @@ namespace BondPricer
 
             app.UseAuthorization();
             app.UseSwagger();
+            app.UseSwaggerUI();
 
             app.MapControllers();
 
