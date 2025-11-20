@@ -8,6 +8,16 @@ namespace BondPricer
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            builder.Services.AddCors(options =>
+            {
+                options.AddPolicy("FrontendDev", policy =>
+                {
+                    policy.WithOrigins("http://localhost:5173")  // Vite dev origin
+                          .AllowAnyHeader()
+                          .AllowAnyMethod();
+                });
+            });
+
             // Add services to the container.
             builder.Services.AddSingleton<IBondLoader>(sp =>
             {
@@ -19,12 +29,13 @@ namespace BondPricer
             builder.Services.AddControllers();
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
-
+        
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
 
             app.UseHttpsRedirection();
+            app.UseCors("FrontendDev");
 
             app.UseAuthorization();
             app.UseSwagger();
